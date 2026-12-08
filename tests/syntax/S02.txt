@@ -1,0 +1,3 @@
+while a<=10 do a:=a+1;
+b:=2+3*4;
+if True ∨ False ∧ a==b then b:=b/2

@@ -1,0 +1,2 @@
+while10:=0;
+if (a<=b ∨ a==b) ∧ (a!=c ∧ b>0 ∧ a<d) then True1:=True else True1:=False
